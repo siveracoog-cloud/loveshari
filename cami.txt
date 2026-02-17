@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Important Question</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+margin-top:100px;
+background-color:#ffe6f0;
+}
+button{
+padding:15px 30px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+.yes{
+background-color:#ff4d6d;
+color:white;
+}
+.no{
+background-color:#999;
+color:white;
+}
+</style>
+</head>
+
+<body>
+
+<h1 id="question">Do you love me?</h1>
+
+<button class="yes" onclick="yesClick()">Yes</button>
+<button class="no" onclick="noClick()">No</button>
+
+<script>
+
+let stage = 0;
+
+function yesClick(){
+
+if(stage == 0){
+document.getElementById("question").innerHTML = "Are you sure?";
+stage = 1;
+}
+
+else if(stage == 1){
+document.getElementById("question").innerHTML = "You're dead.";
+stage = 2;
+}
+
+else{
+document.getElementById("question").innerHTML = "I knew it 💕";
+}
+
+}
+
+function noClick(){
+
+if(stage == 0){
+document.getElementById("question").innerHTML = "Try again. Do you love me?";
+}
+
+else if(stage == 1){
+document.getElementById("question").innerHTML = "Now do you love me?";
+}
+
+else if(stage == 2){
+document.getElementById("question").innerHTML = "Last chance. Do you love me?";
+}
+
+}
+
+</script>
+
+</body>
+</html>
